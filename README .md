@@ -44,17 +44,7 @@ uart-systemverilog/
 
 ##  Block Diagram
 
-```
-clk ────┐
-resetn ─┤   ┌─────────────────────────────────────┐
-        └──►│           uart_top                  │
-            │                                     │
-data_in ───►│  baud_gen → sample_tick             │
-tx_start ──►│           → bit_tick    uart_tx ───►│──► tx_serial_out
-            │           → mid_sample              │
-            │                         uart_rx ◄──│◄── rx_serial_in
-            │                                ───►│──► rx_data, rx_done
-            └─────────────────────────────────────┘
+![Block Diagram](block_diagram.svg)
 
 
 ```

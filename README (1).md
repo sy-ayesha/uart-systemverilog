@@ -1,16 +1,13 @@
-# UART Transmitter & Receiver — SystemVerilog 📡
-
-**VLSI Complex Engineering Project (CEP) | EL-408 | NED University of Engineering and Technology**  
-Course Instructor: Ms. Mariam Jamshaid
+# UART Transmitter & Receiver in SystemVerilog 
 
 ---
 
-## 📌 Project Title
+##  Project Title
 **UART Transmitter and Receiver using SystemVerilog**
 
 ---
 
-## 📖 Overview
+##  Overview
 
 A complete **UART (Universal Asynchronous Receiver and Transmitter)** communication system implemented in SystemVerilog. The design includes a baud rate generator, transmitter, receiver, top-level integration, and a comprehensive testbench — all verified in **ModelSim**.
 
@@ -18,18 +15,18 @@ The system converts 8-bit parallel data into serial UART frames and reconstructs
 
 ---
 
-## ⚙️ Features
+##  Features
 
-- ✅ Full UART frame: Start bit | 8 data bits (LSB first) | Stop bit
-- ✅ Parameterized baud rate generator (50 MHz clock, 115200 baud, 16× oversampling)
-- ✅ FSM-based transmitter and receiver
-- ✅ Framing error detection (`error_flag`)
-- ✅ Loopback test for full-duplex verification
-- ✅ Multiple test scenarios: normal, multi-byte, framing error, reset
+-  Full UART frame: Start bit | 8 data bits (LSB first) | Stop bit
+-  Parameterized baud rate generator (50 MHz clock, 115200 baud, 16× oversampling)
+-  FSM-based transmitter and receiver
+-  Framing error detection (`error_flag`)
+-  Loopback test for full-duplex verification
+-  Multiple test scenarios: normal, multi-byte, framing error, reset
 
 ---
 
-## 🗂️ File Structure
+##  File Structure
 
 ```
 uart-systemverilog/
@@ -39,12 +36,13 @@ uart-systemverilog/
 ├── uart_rx.sv         # UART Receiver FSM with error detection
 ├── uart_top.sv        # Top-level integration with loopback mux
 ├── tb_uart.sv         # Comprehensive testbench
+├── Project report        
 └── README.md
 ```
 
 ---
 
-## 🔌 Block Diagram
+##  Block Diagram
 
 ```
 clk ────┐
@@ -61,7 +59,7 @@ tx_start ──►│           → bit_tick    uart_tx ───►│──►
 
 ---
 
-## 📊 Design Parameters
+##  Design Parameters
 
 | Parameter        | Value       |
 |-----------------|-------------|
@@ -74,7 +72,7 @@ tx_start ──►│           → bit_tick    uart_tx ───►│──►
 
 ---
 
-## 🔄 FSM States
+##  FSM States
 
 **Transmitter:** `IDLE → START → DATA → STOP → IDLE`
 
@@ -82,7 +80,7 @@ tx_start ──►│           → bit_tick    uart_tx ───►│──►
 
 ---
 
-## 🧪 Test Scenarios
+##  Test Scenarios
 
 1. **Normal Transmission** — Single byte TX/RX with data match verification
 2. **Multi-byte Transmission** — 5 bytes back-to-back (0x55, 0xA5, 0xF0, 0x00, 0xFF)
@@ -91,7 +89,7 @@ tx_start ──►│           → bit_tick    uart_tx ───►│──►
 
 ---
 
-## 📈 Simulation Results
+##  Simulation Results
 
 Measured baud rate from ModelSim waveform: **~115,980 bps** (target: 115,200 bps) ✅
 
@@ -103,7 +101,7 @@ Waveforms confirm:
 
 ---
 
-## 👥 Group Members
+##  Group Members
 
 | Name             | Roll No   |
 |------------------|-----------|
@@ -114,5 +112,3 @@ Waveforms confirm:
 
 ---
 
-## 🏷️ Topics
-`systemverilog` `uart` `vlsi` `digital-design` `fpga` `modelsim` `serial-communication` `fsm` `neduet`

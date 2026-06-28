@@ -47,7 +47,6 @@ uart-systemverilog/
 ![Block Diagram](block_diagram.svg)
 
 
-```
 
 ---
 

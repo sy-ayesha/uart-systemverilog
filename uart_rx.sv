@@ -1,9 +1,4 @@
-// uart_rx.sv
-// ============================================================
 // UART Receiver Module
-// UART CEP — VLSI (EL-408)
-// NED University of Engineering and Technology
-// ============================================================
 // Detects start bit, samples 8 data bits, validates stop bit
 // Raises error_flag on framing error (stop bit != 1)
 `timescale 1ns/1ps

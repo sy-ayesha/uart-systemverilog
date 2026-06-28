@@ -1,10 +1,6 @@
-// tb_uart.sv
-// ============================================================
 // Testbench — UART System
-// UART CEP — VLSI (EL-408)
-// NED University of Engineering and Technology
 // Simulated in ModelSim
-// ============================================================
+
 `timescale 1ns/1ps
 
 module tb_uart;

@@ -1,9 +1,4 @@
-// baud_gen.sv
-// ============================================================
 // Baud Rate Generator Module
-// UART CEP — VLSI (EL-408)
-// NED University of Engineering and Technology
-// ============================================================
 `timescale 1ns/1ps
 
 module baud_gen #(

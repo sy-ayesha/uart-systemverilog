@@ -55,6 +55,8 @@ tx_start ──►│           → bit_tick    uart_tx ───►│──►
             │                         uart_rx ◄──│◄── rx_serial_in
             │                                ───►│──► rx_data, rx_done
             └─────────────────────────────────────┘
+
+
 ```
 
 ---
@@ -101,14 +103,4 @@ Waveforms confirm:
 
 ---
 
-##  Group Members
-
-| Name             | Roll No   |
-|------------------|-----------|
-| Syeda Ayesha Ali | EL-22008  |
-| Faraz Malik Awan | EL-22049  |
-| Zukhruf Khan     | EL-22059  |
-| Tamseela Hussain | EL-22062  |
-
----
 
